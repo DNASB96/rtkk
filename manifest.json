@@ -1,0 +1,22 @@
+{
+  "manifest_version": 3,
+  "name": "Remembering the Kanjis-Keywords",
+  "version": "0.1.0",
+  "description": "Shows the RTK keyword of a kanji when you hover over it.",
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "rtkk@dnasb96",
+      "data_collection_permissions": {
+        "required": ["none"]
+      }
+    }
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["dictionary.js", "content.js"],
+      "css": ["tooltip.css"]
+    }
+  ],
+  "host_permissions": ["<all_urls>"]
+}
